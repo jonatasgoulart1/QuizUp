@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Quiz_Online</string>
+
+    <string name="client_id">90599535820-d7nrbp6i8dr1b79rlqlq9utb1ddoh7ge.apps.googleusercontent.com</string>
+
+        <string name="nav_header_title">Quiz Up</string>
+        <string name="nav_header_subtitle">Desafie seu conhecimento</string>
+        <string name="nav_header_desc">Navigation header</string>
+        <string name="search_hint">Buscar quizzes...</string>
+        <string name="categories_title">Categorias Populares</string>
+        <string name="profile_description">Perfil do usuário</string>
+
+
+</resources>

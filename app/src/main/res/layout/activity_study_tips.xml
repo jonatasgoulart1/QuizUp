@@ -1,0 +1,1038 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Card 1: FreeCodeCamp -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_stroke"
+            android:foreground="?android:attr/selectableItemBackground">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/iconContainer1"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    app:cardCornerRadius="30dp"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/platformIcon1"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+
+                        android:src="@drawable/ic_freecodecamp"
+                        app:tint="@color/black" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/categoryBadge1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:textSize="12sp"
+                    app:chipMinHeight="28dp"
+                    app:chipBackgroundColor="@color/chip_background"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer1"
+                    app:layout_constraintTop_toTopOf="@id/iconContainer1"
+                    android:text="Curso Gratuito"/>
+
+                <LinearLayout
+                    android:id="@+id/ratingContainer1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="4dp"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer1"
+                    app:layout_constraintTop_toBottomOf="@id/categoryBadge1">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/baseline_star_outline_24"
+                        app:tint="@color/rating_star" />
+
+                    <TextView
+                        android:id="@+id/ratingText1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:text="4.8"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="• Gratuito"
+                        android:textSize="12sp"
+                        android:textColor="@color/success_color"/>
+                </LinearLayout>
+
+
+                <TextView
+                    android:id="@+id/titleText1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="2dp"
+                    app:layout_constraintStart_toStartOf="@id/iconContainer1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/iconContainer1"
+                    android:text="FreeCodeCamp"/>
+
+                <TextView
+                    android:id="@+id/descriptionText1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="15sp"
+                    android:textColor="@color/text_secondary"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/titleText1"
+                    android:text="Plataforma completa para aprender programação com exercícios práticos, projetos reais e certificações gratuitas."/>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/tagsContainer1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="8dp"
+                    app:chipSpacingHorizontal="6dp"
+                    app:chipSpacingVertical="4dp"
+                    app:layout_constraintStart_toStartOf="@id/titleText1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/descriptionText1"/>
+
+                <View
+                    android:id="@+id/separator1"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@color/divider_color"
+                    app:layout_constraintStart_toStartOf="@id/titleText1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tagsContainer1"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:gravity="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText1"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/separator1">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/accessButton1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:text="Acessar"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:iconGravity="textEnd"
+                        app:iconSize="18dp"
+                        app:cornerRadius="20dp"/>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- Card 2: Curso em Vídeo -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_stroke"
+            android:foreground="?android:attr/selectableItemBackground">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/iconContainer2"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    app:cardCornerRadius="30dp"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/platformIcon2"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+
+                        android:src="@drawable/ic_youtube"
+                         />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/categoryBadge2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:textSize="12sp"
+                    app:chipMinHeight="28dp"
+                    app:chipBackgroundColor="@color/chip_background"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer2"
+                    app:layout_constraintTop_toTopOf="@id/iconContainer2"
+                    android:text="Curso Gratuito"/>
+
+                <LinearLayout
+                    android:id="@+id/ratingContainer2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="4dp"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer2"
+                    app:layout_constraintTop_toBottomOf="@id/categoryBadge2">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/baseline_star_outline_24"
+                        app:tint="@color/rating_star" />
+
+                    <TextView
+                        android:id="@+id/ratingText2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:text="4.7"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="• Gratuito"
+                        android:textSize="12sp"
+                        android:textColor="@color/success_color"/>
+                </LinearLayout>
+
+
+
+                <TextView
+                    android:id="@+id/titleText2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="2dp"
+                    app:layout_constraintStart_toStartOf="@id/iconContainer2"
+                   app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/iconContainer2"
+                    android:text="Curso em Vídeo"/>
+
+                <TextView
+                    android:id="@+id/descriptionText2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="15sp"
+                    android:textColor="@color/text_secondary"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText2"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/titleText2"
+                    android:text="Canal completo com aulas gratuitas e muito didáticas no YouTube."/>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/tagsContainer2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="8dp"
+                    app:chipSpacingHorizontal="6dp"
+                    app:chipSpacingVertical="4dp"
+                    app:layout_constraintStart_toStartOf="@id/titleText2"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/descriptionText2"/>
+
+                <View
+                    android:id="@+id/separator2"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@color/divider_color"
+                    app:layout_constraintStart_toStartOf="@id/titleText2"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tagsContainer2"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:gravity="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText2"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/separator2">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/accessButton2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:text="Acessar"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:iconGravity="textEnd"
+                        app:iconSize="18dp"
+                        app:cornerRadius="20dp"/>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Card 3: Harward-->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_stroke"
+            android:foreground="?android:attr/selectableItemBackground">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/iconContainer3"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    app:cardCornerRadius="30dp"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/platformIcon3"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+
+                        android:src="@drawable/icon_harward"
+                    />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/categoryBadge3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:textSize="12sp"
+                    app:chipMinHeight="28dp"
+                    app:chipBackgroundColor="@color/chip_background"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer3"
+                    app:layout_constraintTop_toTopOf="@id/iconContainer3"
+                    android:text="Tutorial"/>
+
+                <LinearLayout
+                    android:id="@+id/ratingContainer3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="4dp"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer3"
+                    app:layout_constraintTop_toBottomOf="@id/categoryBadge3">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/baseline_star_outline_24"
+                        app:tint="@color/rating_star" />
+
+                    <TextView
+                        android:id="@+id/ratingText3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:text="5.0"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="• Gratuito"
+                        android:textSize="12sp"
+                        android:textColor="@color/success_color"/>
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/favoriteButton3"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:insetLeft="0dp"
+                    android:insetRight="0dp"
+                    app:iconGravity="textStart"
+                    app:iconPadding="0dp"
+                    app:iconSize="24dp"
+                    app:iconTint="@color/text_secondary"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+                <TextView
+                    android:id="@+id/titleText3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="2dp"
+                    app:layout_constraintStart_toStartOf="@id/iconContainer3"
+                    app:layout_constraintEnd_toStartOf="@id/favoriteButton3"
+                    app:layout_constraintTop_toBottomOf="@id/iconContainer3"
+                    android:text="Harvard University "/>
+
+                <TextView
+                    android:id="@+id/descriptionText3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="15sp"
+                    android:textColor="@color/text_secondary"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/titleText3"
+                    android:text="Cursos gratuitos da Harvard em tecnologia, ciência, negócios e outras áreas de estudo."
+                    />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/tagsContainer3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="8dp"
+                    app:chipSpacingHorizontal="6dp"
+                    app:chipSpacingVertical="4dp"
+                    app:layout_constraintStart_toStartOf="@id/titleText3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/descriptionText3"/>
+
+                <View
+                    android:id="@+id/separator3"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@color/divider_color"
+                    app:layout_constraintStart_toStartOf="@id/titleText3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tagsContainer3"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:gravity="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText3"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/separator3">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/accessButton3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:text="Acessar"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:iconGravity="textEnd"
+                        app:iconSize="18dp"
+                        app:cornerRadius="20dp"/>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Card 4: khan academy -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_stroke"
+            android:foreground="?android:attr/selectableItemBackground">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/iconContainer4"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    app:cardCornerRadius="30dp"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/platformIcon4"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:layout_gravity="center"
+
+                        android:src="@drawable/icon_academy"
+                      />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/categoryBadge4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:textSize="12sp"
+                    app:chipMinHeight="28dp"
+                    app:chipBackgroundColor="@color/chip_background"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer4"
+                    app:layout_constraintTop_toTopOf="@id/iconContainer4"
+                    android:text="Curso Gratuito"/>
+
+                <LinearLayout
+                    android:id="@+id/ratingContainer4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="4dp"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer4"
+                    app:layout_constraintTop_toBottomOf="@id/categoryBadge4">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/baseline_star_outline_24"
+                        app:tint="@color/rating_star" />
+
+                    <TextView
+                        android:id="@+id/ratingText4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:text="4.6"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="• Gratuito"
+                        android:textSize="12sp"
+                        android:textColor="@color/success_color"/>
+                </LinearLayout>
+
+
+
+                <TextView
+                    android:id="@+id/titleText4"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="2dp"
+                    app:layout_constraintStart_toStartOf="@id/iconContainer4"
+                    app:layout_constraintTop_toBottomOf="@id/iconContainer4"
+                    android:text="Khan Academy"/>
+
+                <TextView
+                    android:id="@+id/descriptionText4"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="15sp"
+                    android:textColor="@color/text_secondary"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText4"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/titleText4"
+                    android:text="Ensino gratuito de matemática, ciências, finanças pessoais."/>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/tagsContainer4"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="8dp"
+                    app:chipSpacingHorizontal="6dp"
+                    app:chipSpacingVertical="4dp"
+                    app:layout_constraintStart_toStartOf="@id/titleText4"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/descriptionText4"/>
+
+                <View
+                    android:id="@+id/separator4"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@color/divider_color"
+                    app:layout_constraintStart_toStartOf="@id/titleText4"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tagsContainer4"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:gravity="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText4"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/separator4">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/accessButton4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:text="Acessar"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:iconGravity="textEnd"
+                        app:iconSize="18dp"
+                        app:cornerRadius="20dp"/>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Card 5: Escola Virtual -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_stroke"
+            android:foreground="?android:attr/selectableItemBackground">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/iconContainer5"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    app:cardCornerRadius="30dp"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/platformIcon5"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:layout_gravity="center"
+                        android:scaleType="centerCrop"
+
+                        android:src="@drawable/icon_escola"
+                  />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/categoryBadge5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:textSize="12sp"
+                    app:chipMinHeight="28dp"
+                    app:chipBackgroundColor="@color/chip_background"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer5"
+                    app:layout_constraintTop_toTopOf="@id/iconContainer5"
+                    android:text="Curso Gratuito"/>
+
+                <LinearLayout
+                    android:id="@+id/ratingContainer5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="4dp"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer5"
+                    app:layout_constraintTop_toBottomOf="@id/categoryBadge5">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/baseline_star_outline_24"
+                        app:tint="@color/rating_star" />
+
+                    <TextView
+                        android:id="@+id/ratingText5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:text="4.9"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="• Gratuito"
+                        android:textSize="12sp"
+                        android:textColor="@color/success_color"/>
+                </LinearLayout>
+
+
+                <TextView
+                    android:id="@+id/titleText5"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="2dp"
+                    app:layout_constraintStart_toStartOf="@id/iconContainer5"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/iconContainer5"
+                    android:text="Escola Virtual"/>
+
+                <TextView
+                    android:id="@+id/descriptionText5"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="15sp"
+                    android:textColor="@color/text_secondary"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText5"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/titleText5"
+                    android:text="Cursos gratuitos e formação profissional em diversas áreas, oferecidos pela Escola Virtual do Governo Federal."/>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/tagsContainer5"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="8dp"
+                    app:chipSpacingHorizontal="6dp"
+                    app:chipSpacingVertical="4dp"
+                    app:layout_constraintStart_toStartOf="@id/titleText5"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/descriptionText5"/>
+
+                <View
+                    android:id="@+id/separator5"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@color/divider_color"
+                    app:layout_constraintStart_toStartOf="@id/titleText5"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tagsContainer5"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:gravity="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText5"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/separator5">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/accessButton5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:text="Acessar"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:iconGravity="textEnd"
+                        app:iconSize="18dp"
+                        app:cornerRadius="20dp"/>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- Card 2: Curso em Vídeo -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_stroke"
+            android:foreground="?android:attr/selectableItemBackground">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="20dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/iconContainer6"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    app:cardCornerRadius="30dp"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="0dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/platformIcon6"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:layout_gravity="center"
+
+                        android:src="@drawable/logo_sebrae"
+                        />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/categoryBadge6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:textSize="12sp"
+                    app:chipMinHeight="28dp"
+                    app:chipBackgroundColor="@color/chip_background"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer6"
+                    app:layout_constraintTop_toTopOf="@id/iconContainer6"
+                    android:text="Curso Gratuito"/>
+
+                <LinearLayout
+                    android:id="@+id/ratingContainer6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="4dp"
+                    app:layout_constraintStart_toEndOf="@id/iconContainer6"
+                    app:layout_constraintTop_toBottomOf="@id/categoryBadge6">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/baseline_star_outline_24"
+                        app:tint="@color/rating_star" />
+
+                    <TextView
+                        android:id="@+id/ratingText6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:text="4.7"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="• Gratuito"
+                        android:textSize="12sp"
+                        android:textColor="@color/success_color"/>
+                </LinearLayout>
+
+
+
+                <TextView
+                    android:id="@+id/titleText6"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_primary"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="2dp"
+                    app:layout_constraintStart_toStartOf="@id/iconContainer6"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/iconContainer6"
+                    android:text="Sebrae Cursos"/>
+
+                <TextView
+                    android:id="@+id/descriptionText6"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginEnd="8dp"
+                    android:textSize="15sp"
+                    android:textColor="@color/text_secondary"
+                    android:lineSpacingExtra="4dp"
+                    android:maxLines="3"
+                    android:ellipsize="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText6"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/titleText6"
+                    android:text="Cursos gratuitos do Sebrae voltados ao desenvolvimento de competências em gestão, finanças, marketing e empreendedorismo"/>
+
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/tagsContainer6"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginEnd="8dp"
+                    app:chipSpacingHorizontal="6dp"
+                    app:chipSpacingVertical="4dp"
+                    app:layout_constraintStart_toStartOf="@id/titleText6"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/descriptionText6"/>
+
+                <View
+                    android:id="@+id/separator6"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@color/divider_color"
+                    app:layout_constraintStart_toStartOf="@id/titleText6"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tagsContainer6"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal"
+                    android:gravity="end"
+                    app:layout_constraintStart_toStartOf="@id/titleText6"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/separator6">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/accessButton6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:text="Acessar"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        app:iconGravity="textEnd"
+                        app:iconSize="18dp"
+                        app:cornerRadius="20dp"/>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</ScrollView>
